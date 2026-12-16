@@ -1,4 +1,4 @@
-DROP DATABASE IF EXISTS pokemon_rescue;
+-- Active: 1797287711688@@127.0.0.1@5432@pokemon_rescue
 CREATE DATABASE pokemon_rescue;
 
 
@@ -27,4 +27,3 @@ CREATE TABLE pokemon_activities (
     date_of_change TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     description TEXT NOT NULL
 );
-```
