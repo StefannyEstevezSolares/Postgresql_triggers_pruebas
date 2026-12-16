@@ -2,6 +2,8 @@
 
 Repositorio de pruebas y demostracion de triggers en PostgreSQL utilizando PL/pgSQL, bajo la tematica de un centro de rescate Pokemon (`pokemon_rescue`).
 
+![Centro Pokemon](images/pokemon_center.webp)
+
 ## Descripcion
 
 El proyecto implementa una base de datos con tres tablas relacionadas (`pokemon`, `pokemon_center` y `pokemon_activities`) para demostrar el funcionamiento de triggers `BEFORE` y `AFTER` en operaciones `INSERT`, `UPDATE` y `DELETE`:
